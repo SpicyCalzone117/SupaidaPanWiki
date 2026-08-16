@@ -1,0 +1,172 @@
+body {
+    font-family: Arial;
+    background-color: rgb(21, 71, 170);
+    color: white;
+    margin: 0;
+    width: auto;
+    max-width: 100%;
+    min-height: 100vh;
+}
+
+
+header  {
+    background-color: rgb(231, 69, 66);
+    width: 100%;
+    font-size: 25px;
+    font-weight: bolder;
+    text-align: center;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-bottom: 10px;
+}
+
+header img {
+    width: 100px;
+    height: auto;
+}
+
+.judultengah {
+    background-color: white;
+    color: black;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+    border-radius: 25px;
+    border-color: black;
+    border: 5px;
+    border-style: solid;
+}
+
+.hero {
+    background-color: rgb(57, 151, 187);
+    border: 10px;
+    border-radius: 15px;
+    margin: 15px;
+    padding: 15px;
+    border-color: black;
+    border-style: solid;
+    text-align: center;
+    font-size: larger;
+}
+
+.containercard {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    justify-content: center;
+    align-items: stretch;
+    width: 100% !important;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px 80px 20px;
+    gap: 30px;
+    
+}
+
+.cardimg img {
+   width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: black;
+    flex: 0 1 31% !important;
+    display: flex;
+    flex-direction: column;
+    padding: 25px;
+    text-align: center;
+    border-radius: 16px;
+    transition: all 0.4s ease;
+    
+    
+}
+
+.cardimg {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    background: url(img/hover/homecoming.jpg);
+    border-color: rgba(231, 69, 66, 0.5);
+    box-shadow: 0 15px 30px rgba(231, 69, 66, 0.2);
+    color: white;
+}
+
+.disclaimer {
+    text-align: center;
+    
+}
+
+.promo img {
+    width: 100%;
+    display: flex;
+}
+
+.promo {
+    text-align: center;
+    font-size: larger;
+}
+
+.spiderman-profil {
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 30px;
+
+    max-width: 1100px;
+    margin: 50px auto;
+}
+
+.artikel {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+.biodata {
+    background-color: white;
+    color: black;
+    border: 2px solid black;
+    padding: 10px;
+}
+
+.biodata h3 {
+    text-align: center;
+}
+
+.biodata img {
+    width: 100%;
+}
+
+.bio {
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    gap: 10px;
+    padding: 8px 0;
+    border-bottom: 1px solid #ccc;
+}
+
+q {
+    color: rgba(255, 255, 255, 0.591);
+}
+
+footer {
+    background-color: rgb(35, 38, 38);
+    width: 100%;
+    font-size: small;
+    text-align: center;
+    padding-top: 100px;
+    padding-bottom: 20px;
+    
+}
